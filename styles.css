@@ -1,0 +1,15 @@
+
+.hidden {
+    display: none;
+} 
+.shown {
+    display:block;
+}
+td.term {
+    font-size: 6vh;
+    font-weight: bold;
+}   
+td.definition {
+    font-size: 4vh;
+    font-weight: normal;
+}
